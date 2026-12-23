@@ -23,6 +23,7 @@ Available for work on AI agent systems, MCP server design and TypeScript/Node pr
 ## Profiles
 
 - [One Good Engineer & Co.](https://onegoodengineer.pl/): Software delivery studio of one. Whole projects delivered by one senior engineer running a crew of AI agents, in place of a software house. Available in English and Polish.
+- [ChatGPT and Claude integrations](https://onegoodengineer.pl/en/chatgpt-claude-integrations/): MCP servers, ChatGPT plugins, Claude connectors and MCP Apps built for companies, with fixed scopes and prices. A free checker for MCP servers is at https://onegoodengineer.pl/en/plugin/.
 - [Private AI for companies](https://onegoodengineer.pl/prywatne-ai/): Polish service for process audits, measurable local AI and RAG proofs of concept, integrations, access controls and human approval.
 - [Portfolio](https://krystian-gwizdala.github.io/): Full CV, experience and project list.
 - [GitHub](https://github.com/krystiangw): 49 public repositories.
